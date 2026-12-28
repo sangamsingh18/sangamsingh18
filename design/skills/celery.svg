@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="68" viewBox="0 0 110 68" color="#F0F6FF" role="img">
+<title>Celery</title>
+<rect x=".5" y=".5" width="109" height="67" rx="9" fill="#101F33" stroke="#2A405A"/>
+<path d="M14 1h82" stroke="#93D5C2" stroke-width="2" stroke-linecap="round" opacity=".72"/>
+<svg x="39" y="8" width="32" height="32"  fill="#A4D870" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Celery</title><path d="M2.303 0A2.298 2.298 0 0 0 0 2.303v19.394A2.298 2.298 0 0 0 2.303 24h19.394A2.298 2.298 0 0 0 24 21.697V2.303A2.298 2.298 0 0 0 21.697 0zm8.177 3.072c4.098 0 7.028 1.438 7.68 1.764l-1.194 2.55c-2.442-1.057-4.993-1.41-5.672-1.41-1.574 0-2.17.922-2.17 1.763v8.494c0 .869.596 1.791 2.17 1.791.679 0 3.23-.38 5.672-1.41l1.194 2.496c-.435.271-3.637 1.818-7.68 1.818-1.112 0-4.64-.244-4.64-4.64V7.713c0-4.397 3.528-4.64 4.64-4.64z"/></svg>
+<text x="55" y="58" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="14" text-anchor="middle" letter-spacing="-.15" fill="#F4F8FF">Celery</text>
+</svg>
