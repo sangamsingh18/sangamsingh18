@@ -12,15 +12,15 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#experience">Experience</a> &nbsp;·&nbsp;
-  <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
-  <a href="#github-activity">Activity</a>
+  <a href="#user-content-featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#user-content-experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#user-content-technical-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#user-content-github-activity">Activity</a>
 </p>
 
 I’m **Sangam**, a full-stack and AI developer intern at **Ricoz Innovation** and a final-year computer science student at **Parul University**. I’m building BidQuiver to help teams trace AI-generated answers back to the exact page of a tender. My other projects focus on machine learning and data engineering.
 
-<a href="#technical-achievements"><img width="100%" src="design/highlights.svg" alt="668 DSA problems solved | 1,669 peak LeetCode rating | 5 live projects"></a>
+<a href="#user-content-technical-achievements"><img width="100%" src="design/highlights.svg" alt="668 DSA problems solved | 1,669 peak LeetCode rating | 5 live projects"></a>
 
 ## Featured projects
 
@@ -166,7 +166,7 @@ Managed student applications and built Excel and Google Sheets dashboards to tra
 
 - **[668 DSA problems solved](https://codolio.com/profile/sangam_singh_)** across LeetCode (426) and GeeksforGeeks (242), including 28 hard problems on LeetCode.
 - **[1,669 peak LeetCode contest rating](https://leetcode.com/u/sangam__singh_/)** across nine contests.
-- **[Five deployed applications](#featured-projects)** spanning machine learning, document search, interview practice and business operations.
+- **[Five deployed applications](#user-content-featured-projects)** spanning machine learning, document search, interview practice and business operations.
 
 ## GitHub activity
 
@@ -199,4 +199,4 @@ August 2023 – May 2027 (expected) · **CGPA 8.25/10**
 
 I’m open to software engineering roles and collaborations in full-stack development, AI and data engineering. [Email me](mailto:singhsangam1800@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/sangam-singh-94a52633b).
 
-[Portfolio ↗](https://www.sangam18.in/) &nbsp; · &nbsp; [Résumé (PDF)](https://www.sangam18.in/Sangam_SDE.pdf) &nbsp; · &nbsp; [Back to top ↑](#top)
+[Portfolio ↗](https://www.sangam18.in/) &nbsp; · &nbsp; [Résumé (PDF)](https://www.sangam18.in/Sangam_SDE.pdf) &nbsp; · &nbsp; [Back to top ↑](#user-content-top)
