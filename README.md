@@ -18,7 +18,7 @@
   <a href="#github-activity">Activity</a>
 </p>
 
-I’m **Sangam**, a full-stack and AI developer intern at **Ricoz Innovation** and a final-year computer science student at **Parul University**. At Ricoz, I’m building BidQuiver so teams can check AI-generated answers against the exact page of a tender. My other projects focus on machine learning and data engineering.
+I’m **Sangam**, a full-stack and AI developer intern at **Ricoz Innovation** and a final-year computer science student at **Parul University**. I’m building BidQuiver to help teams trace AI-generated answers back to the exact page of a tender. My other projects focus on machine learning and data engineering.
 
 <a href="#technical-achievements"><img width="100%" src="design/highlights.svg" alt="668 DSA problems solved | 1,669 peak LeetCode rating | 5 live projects"></a>
 
@@ -28,7 +28,7 @@ I’m **Sangam**, a full-stack and AI developer intern at **Ricoz Innovation** a
 
 Import spreadsheets or connect a database, then profile and clean the data. The AutoML pipeline compares models, selects one for prediction and generates a plain-language explanation of the results.
 
-`Next.js` `FastAPI` `scikit-learn` `MongoDB` `Groq`
+[![Next.js](https://img.shields.io/badge/Next.js-172B40?style=flat&logo=nextdotjs&logoColor=FFFFFF)](https://nextjs.org/) [![FastAPI](https://img.shields.io/badge/FastAPI-172B40?style=flat&logo=fastapi&logoColor=43D7BF)](https://fastapi.tiangolo.com/) [![scikit-learn](https://img.shields.io/badge/scikit--learn-172B40?style=flat&logo=scikitlearn&logoColor=FFB656)](https://scikit-learn.org/) [![MongoDB](https://img.shields.io/badge/MongoDB-172B40?style=flat&logo=mongodb&logoColor=66DD8B)](https://www.mongodb.com/) [![Groq](https://img.shields.io/badge/Groq-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRkY4RTY4IiAgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTEyLjAzNiAyYy0zLjg1My0uMDM1LTcgMy03LjAzNiA2Ljc4MS0uMDM1IDMuNzgyIDMuMDU1IDYuODcyIDYuOTA4IDYuOTA3aDIuNDJ2LTIuNTY2aC0yLjI5MmMtMi40MDcuMDI4LTQuMzgtMS44NjYtNC40MDgtNC4yMy0uMDI5LTIuMzYyIDEuOTAxLTQuMjk4IDQuMzA4LTQuMzI2aC4xYzIuNDA3IDAgNC4zNTggMS45MTUgNC4zNjUgNC4yNzh2Ni4zMDVjMCAyLjM0Mi0xLjk0NCA0LjI1LTQuMzIzIDQuMjc5YTQuMzc1IDQuMzc1IDAgMDEtMy4wMzMtMS4yNTJsLTEuODUxIDEuODE4QTcgNyAwIDAwMTIuMDI5IDIyaC4wOTJjMy44MDMtLjA1NiA2Ljg1OC0zLjA4MyA2Ljg3OS02LjgxNnYtNi41QzE4LjkwNyA0Ljk2MyAxNS44MTcgMiAxMi4wMzYgMnoiPjwvcGF0aD48L3N2Zz4%3D)](https://console.groq.com/docs/overview)
 
 **[Live demo ↗︎](https://datalytics-ss18.onrender.com/)** &nbsp; · &nbsp; [Datalytics AI source code](https://github.com/sangamsingh18/Datalytics-AI-An-End-to-End-Intelligent-Data-Analytics-and-Machine-Learning-Platform)
 
@@ -36,7 +36,7 @@ Import spreadsheets or connect a database, then profile and clean the data. The 
 
 Practice technical and HR interviews with questions tailored to a résumé and target role. Candidates can speak or type their answers and download a feedback report with a personalized study plan.
 
-`React` `Node.js` `Express` `MongoDB` `Firebase` `Groq`
+[![React](https://img.shields.io/badge/React-172B40?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/) [![Node.js](https://img.shields.io/badge/Node.js-172B40?style=flat&logo=nodedotjs&logoColor=84D576)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express-172B40?style=flat&logo=express&logoColor=FFFFFF)](https://expressjs.com/) [![MongoDB](https://img.shields.io/badge/MongoDB-172B40?style=flat&logo=mongodb&logoColor=66DD8B)](https://www.mongodb.com/) [![Firebase](https://img.shields.io/badge/Firebase-172B40?style=flat&logo=firebase&logoColor=FFCC35)](https://firebase.google.com/) [![Groq](https://img.shields.io/badge/Groq-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRkY4RTY4IiAgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTEyLjAzNiAyYy0zLjg1My0uMDM1LTcgMy03LjAzNiA2Ljc4MS0uMDM1IDMuNzgyIDMuMDU1IDYuODcyIDYuOTA4IDYuOTA3aDIuNDJ2LTIuNTY2aC0yLjI5MmMtMi40MDcuMDI4LTQuMzgtMS44NjYtNC40MDgtNC4yMy0uMDI5LTIuMzYyIDEuOTAxLTQuMjk4IDQuMzA4LTQuMzI2aC4xYzIuNDA3IDAgNC4zNTggMS45MTUgNC4zNjUgNC4yNzh2Ni4zMDVjMCAyLjM0Mi0xLjk0NCA0LjI1LTQuMzIzIDQuMjc5YTQuMzc1IDQuMzc1IDAgMDEtMy4wMzMtMS4yNTJsLTEuODUxIDEuODE4QTcgNyAwIDAwMTIuMDI5IDIyaC4wOTJjMy44MDMtLjA1NiA2Ljg1OC0zLjA4MyA2Ljg3OS02LjgxNnYtNi41QzE4LjkwNyA0Ljk2MyAxNS44MTcgMiAxMi4wMzYgMnoiPjwvcGF0aD48L3N2Zz4%3D)](https://console.groq.com/docs/overview)
 
 **[Live demo ↗︎](https://apnacoach.onrender.com/)** &nbsp; · &nbsp; [ApnaCoach source code](https://github.com/sangamsingh18/ApnaCoach-AI-Powered-Interview-Practice-Placement-Preparation-Platform)
 
@@ -44,7 +44,7 @@ Practice technical and HR interviews with questions tailored to a résumé and t
 
 Ask questions about a GitHub repository, PDF or YouTube transcript. The retriever balances relevance and variety so similar passages don’t crowd out other evidence. Answers cite their sources.
 
-`Python` `Streamlit` `LangChain` `ChromaDB` `Supabase` `Llama 3.3`
+[![Python](https://img.shields.io/badge/Python-172B40?style=flat&logo=python&logoColor=FFD343)](https://www.python.org/) [![Streamlit](https://img.shields.io/badge/Streamlit-172B40?style=flat&logo=streamlit&logoColor=FF7268)](https://streamlit.io/) [![LangChain](https://img.shields.io/badge/LangChain-172B40?style=flat&logo=langchain&logoColor=9CE5DA)](https://www.langchain.com/) [![ChromaDB](https://img.shields.io/badge/ChromaDB-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MyA0MCI%2BPHBhdGggZD0iTTE3LjUwMyAyLjUwMWMtOS42NjUgMC0xNy41IDcuODM1LTE3LjUgMTcuNXM3LjgzNSAxNy41IDE3LjUgMTcuNSAxNy41LTcuODM1IDE3LjUtMTcuNS03LjgzNS0xNy41LTE3LjUtMTcuNXoiIGZpbGw9IiMzMjdFRkYiLz48cGF0aCBkPSJNMzUuMDAzIDIuNTAxYy05LjY2NSAwLTE3LjUgNy44MzUtMTcuNSAxNy41czcuODM1IDE3LjUgMTcuNSAxNy41IDE3LjUtNy44MzQgMTcuNS0xNy41YzAtOS42NjUtNy44MzUtMTcuNS0xNy41LTE3LjV6IiBmaWxsPSIjRkZERTJEIi8%2BPHBhdGggZD0iTTE3LjUwMyAyMC4wMDJjMC05LjY2NSA3LjgzNS0xNy41IDE3LjUtMTcuNXYxNy41aC0xNy41eiIgZmlsbD0iI0ZGNjQ0NiIvPjxwYXRoIGQ9Ik0zNS4wMDMgMjAuMDAxYzAgOS42NjUtNy44MzUgMTcuNS0xNy41IDE3LjV2LTE3LjVoMTcuNXoiIGZpbGw9IiNGRjY0NDYiLz48L3N2Zz4%3D)](https://www.trychroma.com/) [![Supabase](https://img.shields.io/badge/Supabase-172B40?style=flat&logo=supabase&logoColor=52E4A7)](https://supabase.com/) [![Llama 3.3](https://img.shields.io/badge/Llama_3.3-172B40?style=flat&logo=meta&logoColor=7DC4FF)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
 
 **[Live demo ↗︎](https://sanagm18rag.streamlit.app/)** &nbsp; · &nbsp; [InsightRAG source code](https://github.com/sangamsingh18/-InsightRAG--Chat-with-GitHub-Repositories-PDFs-and-YouTube-Content)
 
@@ -52,7 +52,7 @@ Ask questions about a GitHub repository, PDF or YouTube transcript. The retrieve
 
 Bid teams can check tender requirements against company records, review compliance gaps with page references and compare versions of a proposal before exporting it as a PDF.
 
-`React` `Express` `MongoDB` `FastAPI` `ChromaDB`
+[![React](https://img.shields.io/badge/React-172B40?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/) [![Express](https://img.shields.io/badge/Express-172B40?style=flat&logo=express&logoColor=FFFFFF)](https://expressjs.com/) [![MongoDB](https://img.shields.io/badge/MongoDB-172B40?style=flat&logo=mongodb&logoColor=66DD8B)](https://www.mongodb.com/) [![FastAPI](https://img.shields.io/badge/FastAPI-172B40?style=flat&logo=fastapi&logoColor=43D7BF)](https://fastapi.tiangolo.com/) [![ChromaDB](https://img.shields.io/badge/ChromaDB-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MyA0MCI%2BPHBhdGggZD0iTTE3LjUwMyAyLjUwMWMtOS42NjUgMC0xNy41IDcuODM1LTE3LjUgMTcuNXM3LjgzNSAxNy41IDE3LjUgMTcuNSAxNy41LTcuODM1IDE3LjUtMTcuNS03LjgzNS0xNy41LTE3LjUtMTcuNXoiIGZpbGw9IiMzMjdFRkYiLz48cGF0aCBkPSJNMzUuMDAzIDIuNTAxYy05LjY2NSAwLTE3LjUgNy44MzUtMTcuNSAxNy41czcuODM1IDE3LjUgMTcuNSAxNy41IDE3LjUtNy44MzQgMTcuNS0xNy41YzAtOS42NjUtNy44MzUtMTcuNS0xNy41LTE3LjV6IiBmaWxsPSIjRkZERTJEIi8%2BPHBhdGggZD0iTTE3LjUwMyAyMC4wMDJjMC05LjY2NSA3LjgzNS0xNy41IDE3LjUtMTcuNXYxNy41aC0xNy41eiIgZmlsbD0iI0ZGNjQ0NiIvPjxwYXRoIGQ9Ik0zNS4wMDMgMjAuMDAxYzAgOS42NjUtNy44MzUgMTcuNS0xNy41IDE3LjV2LTE3LjVoMTcuNXoiIGZpbGw9IiNGRjY0NDYiLz48L3N2Zz4%3D)](https://www.trychroma.com/)
 
 **[Live demo ↗︎](https://tender-copilot-woad.vercel.app/)** &nbsp; · &nbsp; [BidQuiver source code](https://github.com/sangamsingh18/tender-copilot)
 
@@ -60,7 +60,7 @@ Bid teams can check tender requirements against company records, review complian
 
 Sales, warehouse and finance teams share customer records, inventory, invoices and payments. PostgreSQL row locks prevent conflicting stock updates during delivery confirmation. Each role sees only its permitted reports.
 
-`TypeScript` `React` `Node.js` `Express` `PostgreSQL`
+[![TypeScript](https://img.shields.io/badge/TypeScript-172B40?style=flat&logo=typescript&logoColor=66B5FF)](https://www.typescriptlang.org/) [![React](https://img.shields.io/badge/React-172B40?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/) [![Node.js](https://img.shields.io/badge/Node.js-172B40?style=flat&logo=nodedotjs&logoColor=84D576)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express-172B40?style=flat&logo=express&logoColor=FFFFFF)](https://expressjs.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172B40?style=flat&logo=postgresql&logoColor=90CAFF)](https://www.postgresql.org/)
 
 **[Live demo ↗︎](https://sangamone8crm.onrender.com/)** &nbsp; · &nbsp; [One8 ERP-CRM source code](https://github.com/sangamsingh18/one8-erp-crm)
 
@@ -79,28 +79,88 @@ Managed student applications and built Excel and Google Sheets dashboards to tra
 
 ## Technical skills
 
-**Programming languages and web standards**  
-[![Python](https://img.shields.io/badge/Python-172B40?style=flat&logo=python&logoColor=FFD343)](https://www.python.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-172B40?style=flat&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![TypeScript](https://img.shields.io/badge/TypeScript-172B40?style=flat&logo=typescript&logoColor=66B5FF)](https://www.typescriptlang.org/) [![C++](https://img.shields.io/badge/C%2B%2B-172B40?style=flat&logo=cplusplus&logoColor=83C7FF)](https://isocpp.org/) [![SQL](https://img.shields.io/badge/SQL-172B40?style=flat)](https://www.postgresql.org/docs/current/tutorial-sql.html) [![HTML5](https://img.shields.io/badge/HTML5-172B40?style=flat&logo=html5&logoColor=FF835D)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS3](https://img.shields.io/badge/CSS3-172B40?style=flat&logo=css&logoColor=BEA0FF)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+**Languages and web standards**  
+<a href="https://www.python.org/"><img src="design/skills/python.svg" alt="Python" width="102"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="design/skills/javascript.svg" alt="JavaScript" width="102"></a>
+<a href="https://www.typescriptlang.org/"><img src="design/skills/typescript.svg" alt="TypeScript" width="102"></a>
+<a href="https://isocpp.org/"><img src="design/skills/cplusplus.svg" alt="C++" width="102"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="design/skills/html5.svg" alt="HTML5" width="102"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="design/skills/css.svg" alt="CSS3" width="102"></a>  
+[SyncTYPE](https://github.com/sangamsingh18/sync-type-or-synctype-chrome-extension) · Browser form automation
 
 **Frontend**  
-[![React](https://img.shields.io/badge/React-172B40?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/) [![Next.js](https://img.shields.io/badge/Next.js-172B40?style=flat&logo=nextdotjs&logoColor=FFFFFF)](https://nextjs.org/) [![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-172B40?style=flat&logo=redux&logoColor=C5A2FF)](https://redux-toolkit.js.org/) [![Vite](https://img.shields.io/badge/Vite-172B40?style=flat&logo=vite&logoColor=B1A2FF)](https://vite.dev/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-172B40?style=flat&logo=tailwindcss&logoColor=42D3F8)](https://tailwindcss.com/) [![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-172B40?style=flat&logo=shadcnui&logoColor=FFFFFF)](https://ui.shadcn.com/)
+<a href="https://react.dev/"><img src="design/skills/react.svg" alt="React" width="102"></a>
+<a href="https://nextjs.org/"><img src="design/skills/nextdotjs.svg" alt="Next.js" width="102"></a>
+<a href="https://redux-toolkit.js.org/"><img src="design/skills/redux.svg" alt="Redux Toolkit" width="102"></a>
+<a href="https://vite.dev/"><img src="design/skills/vite.svg" alt="Vite" width="102"></a>
+<a href="https://tailwindcss.com/"><img src="design/skills/tailwindcss.svg" alt="Tailwind CSS" width="102"></a>
+<a href="https://ui.shadcn.com/"><img src="design/skills/shadcnui.svg" alt="shadcn/ui" width="102"></a>  
+[ApnaCoach](https://github.com/sangamsingh18/ApnaCoach-AI-Powered-Interview-Practice-Placement-Preparation-Platform) · Voice and text interviews in React
 
-**Backend and authentication**  
-[![Node.js](https://img.shields.io/badge/Node.js-172B40?style=flat&logo=nodedotjs&logoColor=84D576)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express-172B40?style=flat&logo=express&logoColor=FFFFFF)](https://expressjs.com/) [![FastAPI](https://img.shields.io/badge/FastAPI-172B40?style=flat&logo=fastapi&logoColor=43D7BF)](https://fastapi.tiangolo.com/) [![REST APIs](https://img.shields.io/badge/REST_APIs-172B40?style=flat)](https://developer.mozilla.org/en-US/docs/Glossary/REST) [![JWT](https://img.shields.io/badge/JWT-172B40?style=flat&logo=jsonwebtokens&logoColor=FBA6CF)](https://jwt.io/)
+**Backend, authentication and role-based access**  
+<a href="https://nodejs.org/"><img src="design/skills/nodedotjs.svg" alt="Node.js" width="102"></a>
+<a href="https://expressjs.com/"><img src="design/skills/express.svg" alt="Express" width="102"></a>
+<a href="https://fastapi.tiangolo.com/"><img src="design/skills/fastapi.svg" alt="FastAPI" width="102"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img src="design/skills/rest.svg" alt="REST APIs" width="102"></a>
+<a href="https://jwt.io/"><img src="design/skills/jsonwebtokens.svg" alt="JWT authentication" width="102"></a>
+<a href="https://www.postman.com/"><img src="design/skills/postman.svg" alt="Postman" width="102"></a>  
+[Transaction pipeline](https://github.com/sangamsingh18/ai-powered-transaction-pipeline) · FastAPI and PostgreSQL
 
-**Machine learning and generative AI**  
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-172B40?style=flat&logo=tensorflow&logoColor=FFA54C)](https://www.tensorflow.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-172B40?style=flat&logo=pytorch&logoColor=FF806D)](https://pytorch.org/) [![scikit-learn](https://img.shields.io/badge/scikit--learn-172B40?style=flat&logo=scikitlearn&logoColor=FFB656)](https://scikit-learn.org/) [![LangChain](https://img.shields.io/badge/LangChain-172B40?style=flat&logo=langchain&logoColor=9CE5DA)](https://www.langchain.com/) [![Groq](https://img.shields.io/badge/Groq-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRkY4RTY4IiAgZmlsbC1ydWxlPSJldmVub2RkIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTEyLjAzNiAyYy0zLjg1My0uMDM1LTcgMy03LjAzNiA2Ljc4MS0uMDM1IDMuNzgyIDMuMDU1IDYuODcyIDYuOTA4IDYuOTA3aDIuNDJ2LTIuNTY2aC0yLjI5MmMtMi40MDcuMDI4LTQuMzgtMS44NjYtNC40MDgtNC4yMy0uMDI5LTIuMzYyIDEuOTAxLTQuMjk4IDQuMzA4LTQuMzI2aC4xYzIuNDA3IDAgNC4zNTggMS45MTUgNC4zNjUgNC4yNzh2Ni4zMDVjMCAyLjM0Mi0xLjk0NCA0LjI1LTQuMzIzIDQuMjc5YTQuMzc1IDQuMzc1IDAgMDEtMy4wMzMtMS4yNTJsLTEuODUxIDEuODE4QTcgNyAwIDAwMTIuMDI5IDIyaC4wOTJjMy44MDMtLjA1NiA2Ljg1OC0zLjA4MyA2Ljg3OS02LjgxNnYtNi41QzE4LjkwNyA0Ljk2MyAxNS44MTcgMiAxMi4wMzYgMnoiPjwvcGF0aD48L3N2Zz4%3D)](https://console.groq.com/docs/overview) [![ChromaDB](https://img.shields.io/badge/ChromaDB-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MyA0MCI%2BPHBhdGggZD0iTTE3LjUwMyAyLjUwMWMtOS42NjUgMC0xNy41IDcuODM1LTE3LjUgMTcuNXM3LjgzNSAxNy41IDE3LjUgMTcuNSAxNy41LTcuODM1IDE3LjUtMTcuNS03LjgzNS0xNy41LTE3LjUtMTcuNXoiIGZpbGw9IiMzMjdFRkYiLz48cGF0aCBkPSJNMzUuMDAzIDIuNTAxYy05LjY2NSAwLTE3LjUgNy44MzUtMTcuNSAxNy41czcuODM1IDE3LjUgMTcuNSAxNy41IDE3LjUtNy44MzQgMTcuNS0xNy41YzAtOS42NjUtNy44MzUtMTcuNS0xNy41LTE3LjV6IiBmaWxsPSIjRkZERTJEIi8%2BPHBhdGggZD0iTTE3LjUwMyAyMC4wMDJjMC05LjY2NSA3LjgzNS0xNy41IDE3LjUtMTcuNXYxNy41aC0xNy41eiIgZmlsbD0iI0ZGNjQ0NiIvPjxwYXRoIGQ9Ik0zNS4wMDMgMjAuMDAxYzAgOS42NjUtNy44MzUgMTcuNS0xNy41IDE3LjV2LTE3LjVoMTcuNXoiIGZpbGw9IiNGRjY0NDYiLz48L3N2Zz4%3D)](https://www.trychroma.com/)  
-`Regression` `Classification` `Deep learning` `LLMs` `Retrieval-augmented generation (RAG)`
+**Databases and storage**  
+<a href="https://www.postgresql.org/docs/current/tutorial-sql.html"><img src="design/skills/sql.svg" alt="SQL queries" width="102"></a>
+<a href="https://www.mongodb.com/"><img src="design/skills/mongodb.svg" alt="MongoDB" width="102"></a>
+<a href="https://www.postgresql.org/"><img src="design/skills/postgresql.svg" alt="PostgreSQL" width="102"></a>
+<a href="https://www.mysql.com/"><img src="design/skills/mysql.svg" alt="MySQL" width="102"></a>
+<a href="https://supabase.com/"><img src="design/skills/supabase.svg" alt="Supabase" width="102"></a>
+<a href="https://firebase.google.com/"><img src="design/skills/firebase.svg" alt="Firebase" width="102"></a>  
+[One8 ERP-CRM](https://github.com/sangamsingh18/one8-erp-crm) · Row locking for stock updates
+
+**Machine learning and deep learning**  
+<a href="https://scikit-learn.org/"><img src="design/skills/scikitlearn.svg" alt="scikit-learn" width="102"></a>
+<a href="https://www.tensorflow.org/"><img src="design/skills/tensorflow.svg" alt="TensorFlow" width="102"></a>
+<a href="https://pytorch.org/"><img src="design/skills/pytorch.svg" alt="PyTorch" width="102"></a>
+<a href="https://keras.io/"><img src="design/skills/keras.svg" alt="Keras" width="102"></a>
+<a href="https://opencv.org/"><img src="design/skills/opencv.svg" alt="OpenCV" width="102"></a>
+<a href="https://streamlit.io/"><img src="design/skills/streamlit.svg" alt="Streamlit" width="102"></a>  
+`Regression` `Classification` `Clustering` `Neural networks`  
+[Customer segmentation](https://github.com/sangamsingh18/E-commerce-Customer-Segmentation-System) · K-means clustering
+
+**Generative AI and retrieval**  
+<a href="https://www.langchain.com/"><img src="design/skills/langchain.svg" alt="LangChain" width="102"></a>
+<a href="https://console.groq.com/docs/overview"><img src="design/skills/groq.svg" alt="Groq" width="102"></a>
+<a href="https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"><img src="design/skills/llama.svg" alt="Llama 3.3" width="102"></a>
+<a href="https://www.trychroma.com/"><img src="design/skills/chromadb.svg" alt="ChromaDB" width="102"></a>
+<a href="https://platform.openai.com/docs/"><img src="design/skills/openai.svg" alt="OpenAI API" width="102"></a>
+<a href="https://huggingface.co/BAAI/bge-small-en-v1.5"><img src="design/skills/huggingface.svg" alt="Hugging Face" width="102"></a>  
+`Large language models` `Embeddings` `Retrieval-augmented generation`  
+[InsightRAG](https://github.com/sangamsingh18/-InsightRAG--Chat-with-GitHub-Repositories-PDFs-and-YouTube-Content) · Answers with source citations
 
 **Data analysis and visualization**  
-[![pandas](https://img.shields.io/badge/pandas-172B40?style=flat&logo=pandas&logoColor=D3BEFF)](https://pandas.pydata.org/) [![NumPy](https://img.shields.io/badge/NumPy-172B40?style=flat&logo=numpy&logoColor=71CAFF)](https://numpy.org/) [![Jupyter](https://img.shields.io/badge/Jupyter-172B40?style=flat&logo=jupyter&logoColor=FFA15E)](https://jupyter.org/) [![Plotly](https://img.shields.io/badge/Plotly-172B40?style=flat&logo=plotly&logoColor=8FD4FF)](https://plotly.com/python/) [![Seaborn](https://img.shields.io/badge/Seaborn-172B40?style=flat)](https://seaborn.pydata.org/) [![Power BI](https://img.shields.io/badge/Power_BI-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjRjJDODExIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAgMTJhMSAxIDAgMCAxIDEgMXYxMUg0YTEgMSAwIDAgMS0xLTFWMTNhMSAxIDAgMCAxIDEtMWg2Wm0tMi0uNVY3YTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjE3aC00LjVWMTNhMS41IDEuNSAwIDAgMC0xLjUtMS41SDhabTUtNlYxYTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjIyYTEgMSAwIDAgMS0xIDFoLTMuNVY3QTEuNSAxLjUgMCAwIDAgMTUgNS41aC0yWiIvPjwvc3ZnPg%3D%3D)](https://learn.microsoft.com/en-us/power-bi/)
+<a href="https://pandas.pydata.org/"><img src="design/skills/pandas.svg" alt="pandas" width="102"></a>
+<a href="https://numpy.org/"><img src="design/skills/numpy.svg" alt="NumPy" width="102"></a>
+<a href="https://jupyter.org/"><img src="design/skills/jupyter.svg" alt="Jupyter" width="102"></a>
+<a href="https://matplotlib.org/"><img src="design/skills/matplotlib.svg" alt="Matplotlib" width="102"></a>
+<a href="https://seaborn.pydata.org/"><img src="design/skills/seaborn.svg" alt="Seaborn" width="102"></a>
+<a href="https://plotly.com/python/"><img src="design/skills/plotly.svg" alt="Plotly" width="102"></a>  
+[Datalytics AI](https://github.com/sangamsingh18/Datalytics-AI-An-End-to-End-Intelligent-Data-Analytics-and-Machine-Learning-Platform) · Dataset profiling and model comparison
 
-**Databases and cloud services**  
-[![MongoDB](https://img.shields.io/badge/MongoDB-172B40?style=flat&logo=mongodb&logoColor=66DD8B)](https://www.mongodb.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172B40?style=flat&logo=postgresql&logoColor=90CAFF)](https://www.postgresql.org/) [![MySQL](https://img.shields.io/badge/MySQL-172B40?style=flat&logo=mysql&logoColor=8FD6FC)](https://www.mysql.com/) [![Supabase](https://img.shields.io/badge/Supabase-172B40?style=flat&logo=supabase&logoColor=52E4A7)](https://supabase.com/) [![Firebase](https://img.shields.io/badge/Firebase-172B40?style=flat&logo=firebase&logoColor=FFCC35)](https://firebase.google.com/) [![AWS fundamentals](https://img.shields.io/badge/AWS_fundamentals-172B40?style=flat)](https://aws.amazon.com/)
+**Cloud and deployment**  
+<a href="https://git-scm.com/"><img src="design/skills/git.svg" alt="Git" width="102"></a>
+<a href="https://github.com/"><img src="design/skills/github.svg" alt="GitHub" width="102"></a>
+<a href="https://www.docker.com/"><img src="design/skills/docker.svg" alt="Docker" width="102"></a>
+<a href="https://vercel.com/"><img src="design/skills/vercel.svg" alt="Vercel" width="102"></a>
+<a href="https://render.com/"><img src="design/skills/render.svg" alt="Render" width="102"></a>
+<a href="https://aws.amazon.com/"><img src="design/skills/aws.svg" alt="AWS Cloud Foundations" width="102"></a>  
+[BidQuiver](https://github.com/sangamsingh18/tender-copilot) · Vercel and Render deployment
 
-**Development and deployment**  
-[![Git](https://img.shields.io/badge/Git-172B40?style=flat&logo=git&logoColor=FF8267)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-172B40?style=flat&logo=github&logoColor=FFFFFF)](https://github.com/) [![Docker](https://img.shields.io/badge/Docker-172B40?style=flat&logo=docker&logoColor=55B8FF)](https://www.docker.com/) [![Postman](https://img.shields.io/badge/Postman-172B40?style=flat&logo=postman&logoColor=FF936A)](https://www.postman.com/) [![VS Code](https://img.shields.io/badge/VS_Code-172B40?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjNjNDMUZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjMuMTUgMi41ODdMMTguMjEuMjFhMS40OTQgMS40OTQgMCAwIDAtMS43MDUuMjlsLTkuNDYgOC42My00LjEyLTMuMTI4YS45OTkuOTk5IDAgMCAwLTEuMjc2LjA1N0wuMzI3IDcuMjYxQTEgMSAwIDAgMCAuMzI2IDguNzRMMy44OTkgMTIgLjMyNiAxNS4yNmExIDEgMCAwIDAgLjAwMSAxLjQ3OUwxLjY1IDE3Ljk0YS45OTkuOTk5IDAgMCAwIDEuMjc2LjA1N2w0LjEyLTMuMTI4IDkuNDYgOC42M2ExLjQ5MiAxLjQ5MiAwIDAgMCAxLjcwNC4yOWw0Ljk0Mi0yLjM3N0ExLjUgMS41IDAgMCAwIDI0IDIwLjA2VjMuOTM5YTEuNSAxLjUgMCAwIDAtLjg1LTEuMzUyem0tNS4xNDYgMTQuODYxTDEwLjgyNiAxMmw3LjE3OC01LjQ0OHYxMC44OTZ6Ii8%2BPC9zdmc%2B)](https://code.visualstudio.com/) [![Vercel](https://img.shields.io/badge/Vercel-172B40?style=flat&logo=vercel&logoColor=FFFFFF)](https://vercel.com/) [![Render](https://img.shields.io/badge/Render-172B40?style=flat&logo=render&logoColor=FFFFFF)](https://render.com/)  
-[![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-172B40?style=flat)](https://openai.com/codex/) [![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-172B40?style=flat)](https://antigravity.google/)
+**Reporting and developer tools**  
+<a href="https://learn.microsoft.com/en-us/power-bi/"><img src="design/skills/powerbi.svg" alt="Power BI" width="102"></a>
+<a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="design/skills/microsoftexcel.svg" alt="Excel" width="102"></a>
+<a href="https://workspace.google.com/products/sheets/"><img src="design/skills/googlesheets.svg" alt="Google Sheets" width="102"></a>
+<a href="https://code.visualstudio.com/"><img src="design/skills/vscode.svg" alt="VS Code" width="102"></a>
+<a href="https://openai.com/codex/"><img src="design/skills/codex.svg" alt="OpenAI Codex" width="102"></a>
+<a href="https://antigravity.google/"><img src="design/skills/antigravity.svg" alt="Google Antigravity" width="102"></a>  
+[Motorola dashboard](https://github.com/sangamsingh18/motorola-sales-dashboard) · Power BI sales reporting
 
 ## Technical achievements
 
