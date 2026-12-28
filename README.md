@@ -1,5 +1,6 @@
-<h1 align="center">Sangam Singh</h1>
-<p align="center"><em>Software Engineer | Full Stack &amp; AI Developer | Generative AI &amp; Machine Learning Enthusiast</em></p>
+<a name="top"></a>
+
+<a href="https://www.sangam18.in/"><img width="100%" src="design/sangam.svg" alt="Sangam Singh | Software Engineer | Full Stack &amp; AI Developer | Generative AI &amp; Machine Learning Enthusiast"></a>
 
 <p align="center">
   <a href="https://www.sangam18.in/"><img height="24" src="https://img.shields.io/badge/Portfolio-172B40?style=flat" alt="Portfolio"></a>
@@ -10,7 +11,58 @@
   <a href="mailto:singhsangam1800@gmail.com"><img height="24" src="https://img.shields.io/badge/Email-172B40?style=flat&amp;logo=gmail&amp;logoColor=FF8978" alt="Email Sangam Singh"></a>
 </p>
 
-At **Ricoz Innovation**, I build software that helps bid teams check AI-generated answers against the original tender. I work across React interfaces, backend APIs and machine learning pipelines. I’m a final-year computer science student at Parul University with an interest in data engineering.
+<p align="center">
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a>
+</p>
+
+I’m **Sangam**, a full-stack and AI developer intern at **Ricoz Innovation** and a final-year computer science student at **Parul University**. At Ricoz, I’m building BidQuiver so teams can check AI-generated answers against the exact page of a tender. My other projects focus on machine learning and data engineering.
+
+<a href="#technical-achievements"><img width="100%" src="design/highlights.svg" alt="668 DSA problems solved | 1,669 peak LeetCode rating | 5 live projects"></a>
+
+## Featured projects
+
+<a href="https://github.com/sangamsingh18/Datalytics-AI-An-End-to-End-Intelligent-Data-Analytics-and-Machine-Learning-Platform"><img width="100%" src="design/datalytics.svg" alt="Datalytics AI | Analytics &amp; AutoML"></a>
+
+Import spreadsheets or connect a database, then profile and clean the data. The AutoML pipeline compares models, selects one for prediction and generates a plain-language explanation of the results.
+
+`Next.js` `FastAPI` `scikit-learn` `MongoDB` `Groq`
+
+**[Live demo ↗︎](https://datalytics-ss18.onrender.com/)** &nbsp; · &nbsp; [Datalytics AI source code](https://github.com/sangamsingh18/Datalytics-AI-An-End-to-End-Intelligent-Data-Analytics-and-Machine-Learning-Platform)
+
+<a href="https://github.com/sangamsingh18/ApnaCoach-AI-Powered-Interview-Practice-Placement-Preparation-Platform"><img width="100%" src="design/apnacoach.svg" alt="ApnaCoach | AI interview practice"></a>
+
+Practice technical and HR interviews with questions tailored to a résumé and target role. Candidates can speak or type their answers and download a feedback report with a personalized study plan.
+
+`React` `Node.js` `Express` `MongoDB` `Firebase` `Groq`
+
+**[Live demo ↗︎](https://apnacoach.onrender.com/)** &nbsp; · &nbsp; [ApnaCoach source code](https://github.com/sangamsingh18/ApnaCoach-AI-Powered-Interview-Practice-Placement-Preparation-Platform)
+
+<a href="https://github.com/sangamsingh18/-InsightRAG--Chat-with-GitHub-Repositories-PDFs-and-YouTube-Content"><img width="100%" src="design/insightrag.svg" alt="InsightRAG | Knowledge retrieval"></a>
+
+Ask questions about a GitHub repository, PDF or YouTube transcript. The retriever balances relevance and variety so similar passages don’t crowd out other evidence. Answers cite their sources.
+
+`Python` `Streamlit` `LangChain` `ChromaDB` `Supabase` `Llama 3.3`
+
+**[Live demo ↗︎](https://sanagm18rag.streamlit.app/)** &nbsp; · &nbsp; [InsightRAG source code](https://github.com/sangamsingh18/-InsightRAG--Chat-with-GitHub-Repositories-PDFs-and-YouTube-Content)
+
+<a href="https://github.com/sangamsingh18/tender-copilot"><img width="100%" src="design/bidquiver.svg" alt="BidQuiver | Tender &amp; bid management"></a>
+
+Bid teams can check tender requirements against company records, review compliance gaps with page references and compare versions of a proposal before exporting it as a PDF.
+
+`React` `Express` `MongoDB` `FastAPI` `ChromaDB`
+
+**[Live demo ↗︎](https://tender-copilot-woad.vercel.app/)** &nbsp; · &nbsp; [BidQuiver source code](https://github.com/sangamsingh18/tender-copilot)
+
+<a href="https://github.com/sangamsingh18/one8-erp-crm"><img width="100%" src="design/one8.svg" alt="One8 ERP-CRM | Business operations"></a>
+
+Sales, warehouse and finance teams share customer records, inventory, invoices and payments. PostgreSQL row locks prevent conflicting stock updates during delivery confirmation. Each role sees only its permitted reports.
+
+`TypeScript` `React` `Node.js` `Express` `PostgreSQL`
+
+**[Live demo ↗︎](https://sangamone8crm.onrender.com/)** &nbsp; · &nbsp; [One8 ERP-CRM source code](https://github.com/sangamsingh18/one8-erp-crm)
 
 ## Experience
 
@@ -24,33 +76,6 @@ At **Ricoz Innovation**, I build software that helps bid teams check AI-generate
 *March – November 2025 · Vadodara, Gujarat*
 
 Managed student applications and built Excel and Google Sheets dashboards to track admissions and support outreach campaigns.
-
-## Featured projects
-
-**[Datalytics AI](https://github.com/sangamsingh18/Datalytics-AI-An-End-to-End-Intelligent-Data-Analytics-and-Machine-Learning-Platform)** · Analytics and AutoML · [Live demo](https://datalytics-ss18.onrender.com/)  
-*Next.js · FastAPI · scikit-learn · MongoDB · Groq*
-
-Import spreadsheets or connect a database, then profile and clean the data. The AutoML pipeline compares models, selects one for prediction and generates a plain-language explanation of the results.
-
-**[ApnaCoach](https://github.com/sangamsingh18/ApnaCoach-AI-Powered-Interview-Practice-Placement-Preparation-Platform)** · Interview preparation · [Live demo](https://apnacoach.onrender.com/)  
-*React · Node.js · Express · MongoDB · Firebase · Groq*
-
-Practice technical and HR interviews with questions tailored to a résumé and target role. Candidates can speak or type their answers and download a feedback report with a personalized study plan.
-
-**[InsightRAG](https://github.com/sangamsingh18/-InsightRAG--Chat-with-GitHub-Repositories-PDFs-and-YouTube-Content)** · Knowledge retrieval · [Live demo](https://sanagm18rag.streamlit.app/)  
-*Python · Streamlit · LangChain · ChromaDB · Supabase · Llama 3.3*
-
-Ask questions about a GitHub repository, PDF or YouTube transcript. The retriever balances relevance and variety so similar passages don’t crowd out other evidence. Answers cite their sources.
-
-**[BidQuiver](https://github.com/sangamsingh18/tender-copilot)** · Tender and bid management · [Live demo](https://tender-copilot-woad.vercel.app/)  
-*React · Express · MongoDB · FastAPI · ChromaDB*
-
-Bid teams can check tender requirements against company records, review compliance gaps with page references and compare versions of a proposal before exporting it as a PDF.
-
-**[One8 ERP-CRM](https://github.com/sangamsingh18/one8-erp-crm)** · Operations portal · [Live demo](https://sangamone8crm.onrender.com/)  
-*TypeScript · React · Node.js · Express · PostgreSQL*
-
-Sales, warehouse and finance teams share customer records, inventory, invoices and payments. PostgreSQL row locks prevent conflicting stock updates during delivery confirmation. Each role sees only its permitted reports.
 
 ## Technical skills
 
@@ -81,7 +106,19 @@ Sales, warehouse and finance teams share customer records, inventory, invoices a
 
 - **[668 DSA problems solved](https://codolio.com/profile/sangam_singh_)** across LeetCode (426) and GeeksforGeeks (242), including 28 hard problems on LeetCode.
 - **[1,669 peak LeetCode contest rating](https://leetcode.com/u/sangam__singh_/)** across nine contests.
-- Deployed **five full-stack applications**, including an AutoML platform and a retrieval system that searches code, PDFs and video transcripts.
+- **[Five deployed applications](#featured-projects)** spanning machine learning, document search, interview practice and business operations.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
+  <img width="100%" src="profile-3d-contrib/profile-green.svg" alt="Sangam’s GitHub contributions over the last year, with a breakdown by activity and repository language">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/sangamsingh18?tab=repositories">Browse repositories</a> &nbsp;·&nbsp;
+  <a href="https://streak-stats.demolab.com/?user=sangamsingh18&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=13273B&amp;ring=72DAD4&amp;fire=72DAD4&amp;currStreakLabel=72DAD4">Contribution streaks</a>
+</p>
 
 ## Education
 
@@ -98,13 +135,8 @@ August 2023 – May 2027 (expected) · **CGPA 8.25/10**
 - **Cisco Networking Academy** · AI Fundamentals with IBM SkillsBuild
 - **Great Learning** · Introduction to SAP
 
-## GitHub activity
-
-[128 contributions](https://github.com/sangamsingh18?tab=overview#js-contribution-activity-description) from January 1 to December 27, 2026 · [Contribution streaks](https://streak-stats.demolab.com/?user=sangamsingh18&theme=github-dark-blue&hide_border=true&background=13273B&ring=72DAD4&fire=72DAD4&currStreakLabel=72DAD4) · [Public repositories](https://github.com/sangamsingh18?tab=repositories)
-
-Most common primary languages and formats across my original public repositories · December 2026  
-**JavaScript** (8) · **Jupyter Notebook** (7) · **Python** (4) · **TypeScript** (2)
-
 ## Get in touch
 
 I’m open to software engineering roles and collaborations in full-stack development, AI and data engineering. [Email me](mailto:singhsangam1800@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/sangam-singh-94a52633b).
+
+[Portfolio ↗](https://www.sangam18.in/) &nbsp; · &nbsp; [Résumé (PDF)](https://www.sangam18.in/Sangam_SDE.pdf) &nbsp; · &nbsp; [Back to top ↑](#top)
