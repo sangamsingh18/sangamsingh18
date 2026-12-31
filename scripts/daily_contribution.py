@@ -20,6 +20,7 @@ USER = "sangamsingh18"
 REPO = f"{USER}/{USER}"
 ROOT = f"/repos/{REPO}"
 TARGET = 5
+METRICS = ("public repositories", "followers", "repository stars", "repository forks")
 COUNT = "Today's contributions (GitHub calendar)"
 LINE = re.compile(rb"(?m)^Automated profile maintenance: \d{4}-\d{2}-\d{2}(?=\r?$)")
 NETWORK = (URLError, TimeoutError, ConnectionError, http.client.HTTPException)
@@ -58,6 +59,49 @@ def edit(raw, day):
     separator = b"" if not raw or raw.endswith(newline * 2) else (
         newline if raw.endswith(newline) else newline * 2)
     return raw + separator + marker + newline
+
+
+def public_metrics():
+    """Read only public, owner-scoped statistics. Never substitute an estimate."""
+    profile = api(f"/users/{USER}")
+    repos = {}
+    page = 1
+    while True:
+        rows = api(f"/users/{USER}/repos?type=owner&sort=full_name&per_page=100&page={page}")
+        for row in rows:
+            if not row["private"] and row["owner"]["login"] == USER:
+                repos[row["id"]] = row
+        if len(rows) < 100:
+            break
+        page += 1
+    if len(repos) != profile["public_repos"]:
+        raise Failure("Incomplete public repository list. No estimate used.")
+    return dict(zip(METRICS, (
+        len(repos), profile["followers"],
+        sum(r["stargazers_count"] for r in repos.values()),
+        sum(r["forks_count"] for r in repos.values()),
+    ), strict=True))
+
+
+def snapshot(raw, day, metric, value):
+    """Keep one dated HTML comment per metric and freeze the first reading each day."""
+    if metric not in METRICS or type(value) is not int or value < 0:
+        raise Failure("Invalid public metric")
+    prefix = f"<!-- Automated GitHub snapshot: {metric} | ".encode()
+    pattern = re.compile(rb"(?m)^" + re.escape(prefix) +
+                         rb"(\d{4}-\d{2}-\d{2}) \| (\d+) -->(?=\r?$)")
+    match = pattern.search(raw)
+    if raw.count(prefix) != int(match is not None):
+        raise Failure("Malformed or repeated snapshot for " + metric)
+    line = prefix + f"{day} | {value} -->".encode()
+    if match:
+        if match[1] > day.encode():
+            raise Failure("Snapshot from a later day found")
+        if match[1] == day.encode():
+            return raw
+        return raw[:match.start()] + line + raw[match.end():]
+    nl = b"\r\n" if b"\r\n" in raw else b"\n"
+    return raw + (b"" if raw.endswith(nl) else nl) + line + nl
 
 
 def pause(seconds, reason):
@@ -141,10 +185,12 @@ def readme(ref, eventual=False):
 
 
 def previous(head, message):
-    # Scan the complete path history pinned to the snapshot. No search index lag.
+    # All scheduled writes are after 15:30 UTC. Include the entire IST day.
+    start = datetime.fromisoformat(message[-10:]).replace(tzinfo=IST)
+    since = start.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     page = 1
     while True:
-        args = urlencode(dict(sha=head, path="README.md", per_page=100, page=page))
+        args = urlencode(dict(sha=head, path="README.md", since=since, per_page=100, page=page))
         rows = api(ROOT + "/commits?" + args)
         for row in rows:
             if row["commit"]["message"].split("\n")[0] == message:
@@ -171,25 +217,30 @@ def verify(sha, message, expected, report):
         f"GitHub links the commit to @{USER}. Calendar inclusion of this SHA is unconfirmed.")
 
 
-def maintain(day, preview, report):
-    message = f"docs: automated profile maintenance {day}"
-    branch = api(ROOT)["default_branch"]
-    if branch != os.environ["DEFAULT_BRANCH"]:
-        raise Failure("Default branch changed during run")
-    author = os.environ.get("PROFILE_AUTHOR_EMAIL", "")
-    if not author or "@" not in author:
-        raise Failure("Missing PROFILE_AUTHOR_EMAIL")
+def maintain_one(day, preview, report, branch, author, metric=None, value=None):
+    action = f"snapshot {metric}" if metric else "profile maintenance"
+    message = f"docs: automated {action} {day}"
     for attempt in range(4):
         head = api(ROOT + "/branches/" + quote(branch, safe=""))["commit"]["sha"]
         blob, raw = readme(head)
-        updated = edit(raw, day)
+        updated = snapshot(raw, day, metric, value) if metric else edit(raw, day)
         prior = previous(head, message)
         if prior:
             report.update(README="Already current" if raw == updated else "Line changed since commit",
                           Commit="Existing commit found, skipped write")
             # Verify the original bytes independently of later unrelated edits.
             original = readme(prior + "^")[1]
-            verify(prior, message, edit(original, day), report)
+            if metric:
+                # A later rerun may see a different statistic. Recover the original reading.
+                saved = readme(prior)[1]
+                prefix = f"<!-- Automated GitHub snapshot: {metric} | {day} | ".encode()
+                recorded = re.search(rb"(?m)^" + re.escape(prefix) + rb"(\d+) -->(?=\r?$)", saved)
+                if not recorded or recorded[0] not in raw:
+                    raise Failure("Today's snapshot was altered. Duplicate commit prevented.")
+                expected = snapshot(original, day, metric, int(recorded[1]))
+            else:
+                expected = edit(original, day)
+            verify(prior, message, expected, report)
             if raw != updated:
                 raise Failure("Today's line was removed or changed. Duplicate commit prevented.")
             return
@@ -215,6 +266,42 @@ def maintain(day, preview, report):
         report.update(README="Updated", Commit="Pushed to " + branch)
         verify(result["commit"]["sha"], message, updated, report)
         return
+
+
+def maintain(day, preview, report):
+    branch = api(ROOT)["default_branch"]
+    if branch != os.environ["DEFAULT_BRANCH"]:
+        raise Failure("Default branch changed during run")
+    author = os.environ.get("PROFILE_AUTHOR_EMAIL", "")
+    if not author or "@" not in author:
+        raise Failure("Missing PROFILE_AUTHOR_EMAIL")
+    readings = public_metrics()
+    links = []
+    written = 0
+    for metric in (None, *METRICS):
+        step = {}
+        label = metric or "profile maintenance"
+        try:
+            maintain_one(day, preview, step, branch, author, metric, readings.get(metric))
+        except Exception:
+            report[label] = step.get("Commit", "Failed before write")
+            report["README"] = f"Stopped at {label}. {written} new commits verified so far."
+            if step.get("Commit URL"):
+                report["Unconfirmed commit"] = step["Commit URL"]
+            raise
+        report[label] = step["Commit"]
+        if step.get("Commit URL"):
+            links.append(step["Commit URL"])
+            report["Commit URL"] = "\n".join(links)
+            written += int(step["README"] == "Updated")
+            report["Contribution verification"] = (
+                f"GitHub links {len(links)}/{TARGET} commits to @{USER}. "
+                "Calendar inclusion of individual commits is unconfirmed.")
+        report["Commit"] = f"{len(links)}/{TARGET} verified, {written} newly pushed"
+    if preview:
+        report["README"] = "All five checks passed. Dry run, no push."
+    else:
+        report["README"] = "Maintenance date and four public snapshots verified"
 
 
 def send(day, body):

@@ -96,7 +96,34 @@ class Tests(unittest.TestCase):
             return {"type": "file", "encoding": "base64", "sha": "blob", "size": len(raw),
                     "content": d.base64.b64encode(raw)}
         with patch.object(d, "api", side_effect=fake):
-            d.maintain(DAY, mode == "manual", report)
+            d.maintain_one(DAY, mode == "manual", report, "main", "a@example.org")
+
+    def test_snapshot_freezes_and_preserves(self):
+        raw = b"Title\r\n\r\n[link](a)\r\n"
+        for metric in d.METRICS:
+            saved = d.snapshot(raw, DAY, metric, 2)
+            self.assertTrue(saved.startswith(raw))
+            self.assertEqual(d.snapshot(saved, DAY, metric, 3), saved)
+            tomorrow = d.snapshot(saved, "2027-01-02", metric, 3)
+            self.assertEqual(tomorrow, raw + saved[len(raw):].replace(b"2027-01-01 | 2", b"2027-01-02 | 3"))
+            with self.assertRaises(d.Failure):
+                d.snapshot(saved + saved, DAY, metric, 3)
+            raw = saved
+        self.assertEqual(raw.count(b"<!-- Automated GitHub"), 4)
+
+    def test_five_even_when_above_target(self):
+        with patch.object(d, "api", return_value={"default_branch": "main"}), \
+                patch.object(d, "public_metrics", return_value=dict.fromkeys(d.METRICS, 1)), \
+                patch.object(d, "maintain_one") as one:
+            def record(day, preview, report, branch, author, metric, value):
+                report.update(Commit="OK", README="Updated")
+                report["Commit URL"] = "https://example.org/" + str(metric)
+            one.side_effect = record
+            report = {d.COUNT: "15"}
+            d.maintain(DAY, False, report)
+            self.assertEqual(one.call_count, 5)
+            self.assertEqual(len(set(report["Commit URL"].splitlines())), 5)
+            self.assertIn("5/5 verified", report["Commit"])
 
     def test_write_and_lost_reply(self):
         for mode in ("normal", "lost"):
