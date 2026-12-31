@@ -28,6 +28,13 @@ class Tests(unittest.TestCase):
         self.enterContext(patch.object(d, "now", return_value=CLOCK))
         self.enterContext(redirect_stdout(io.StringIO()))
 
+    def test_daily_goal(self):
+        self.assertIn("5 remaining", d.progress("0"))
+        self.assertIn("1 remaining", d.progress("4"))
+        self.assertIn("reached", d.progress("5"))
+        self.assertIn("reached", d.progress("7"))
+        self.assertIn("unknown", d.progress("Unavailable"))
+
     def test_year(self):
         self.assertFalse(d.eligible(CLOCK - timedelta(seconds=1)))
         self.assertFalse(d.eligible(CLOCK - timedelta(days=1)))
@@ -118,6 +125,19 @@ class Tests(unittest.TestCase):
                 patch.object(d.time, "sleep") as sleep:
             self.assertEqual(d.api("/test"), {})
             sleep.assert_called_once_with(7)
+
+    def test_conflict_requires_a_new_snapshot(self):
+        exc = HTTPError("url", 409, "", {}, None)
+        with patch.object(d, "urlopen", side_effect=exc) as http, patch.object(d.time, "sleep"):
+            with self.assertRaises(d.Refresh):
+                d.api("/test", {}, method="PUT")
+            self.assertEqual(http.call_count, 1)
+
+    def test_temporary_network_failure(self):
+        with patch.object(d, "urlopen", side_effect=[TimeoutError(), io.BytesIO(b"{}")]), \
+                patch.object(d.time, "sleep") as sleep:
+            self.assertEqual(d.api("/test"), {})
+            sleep.assert_called_once_with(2)
 
     def test_smtp(self):
         with patch.object(d.smtplib, "SMTP_SSL") as factory, patch.object(d.time, "sleep"):

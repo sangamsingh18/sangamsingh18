@@ -19,6 +19,8 @@ IST = timezone(timedelta(hours=5, minutes=30), "IST")
 USER = "sangamsingh18"
 REPO = f"{USER}/{USER}"
 ROOT = f"/repos/{REPO}"
+TARGET = 5
+COUNT = "Today's contributions (GitHub calendar)"
 LINE = re.compile(rb"(?m)^Automated profile maintenance: \d{4}-\d{2}-\d{2}(?=\r?$)")
 NETWORK = (URLError, TimeoutError, ConnectionError, http.client.HTTPException)
 
@@ -247,6 +249,14 @@ def send(day, body):
     raise Failure("Gmail delivery failed after four attempts")
 
 
+def progress(value):
+    if not value.isdecimal():
+        return f"Goal {TARGET}. Remaining count unknown."
+    remaining = max(0, TARGET - int(value))
+    return (f"Goal {TARGET} reached" if not remaining else
+            f"{remaining} remaining to reach {TARGET} at last check. Calendar updates may lag.")
+
+
 def main():
     start = now()
     event = os.environ["GITHUB_EVENT_NAME"]
@@ -259,7 +269,7 @@ def main():
     day = start.date().isoformat()
     report = {"Mode": "Manual test" if preview else "Scheduled maintenance",
               "Execution (IST)": start.isoformat(timespec="seconds"),
-              "Today's contributions (GitHub calendar)": "Unavailable",
+              COUNT: "Unavailable", "Daily target": "Pending",
               "README": "Unchanged", "Commit": "No write attempted",
               "Commit URL": "N/A", "Contribution verification": "No maintenance commit verified",
               "Status": "SUCCESS", "Error": "None"}
@@ -269,24 +279,28 @@ def main():
             if datetime.fromisoformat(run["created_at"]).astimezone(IST).date() != start.date():
                 print("Ignoring a rerun from another day.")
                 return 0
-        report["Today's contributions (GitHub calendar)"] = count(day)
+        report[COUNT] = count(day)
         maintain(day, preview, report)
         if not preview:
-            report["Today's contributions (GitHub calendar)"] = count(day)
+            report[COUNT] = count(day)
     except Exception as exc:
         report.update(Status="FAILURE", Error=safe(exc))
+    report["Daily target"] = progress(report[COUNT])
     body = "\n".join(f"{k}: {v}" for k, v in report.items())
     print(body, flush=True)
-    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
-        with Path(summary).open("a", encoding="utf-8") as stream:
-            stream.write("### Daily profile report\n\n" + body.replace("\n", "  \n") + "\n")
+    failed = report["Status"] != "SUCCESS"
     try:
         send(day, body)
-        print("Gmail accepted the report.")
+        delivery = "Gmail accepted the report."
+        print(delivery)
     except Exception as exc:
-        print("::error::Email delivery failed - " + safe(exc))
-        return 1
-    return int(report["Status"] != "SUCCESS")
+        delivery = "Email delivery failed - " + safe(exc)
+        print("::error::" + delivery)
+        failed = True
+    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with Path(summary).open("a", encoding="utf-8") as stream:
+            stream.write("### Daily profile report\n\n" + body.replace("\n", "  \n") + "\n\n" + delivery + "\n")
+    return int(failed)
 
 
 if __name__ == "__main__":
