@@ -1,0 +1,53 @@
+name: Daily profile maintenance
+
+on:
+  schedule:
+    - cron: '30 15 * * *' # 21:00 Asia/Kolkata
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: daily-profile-maintenance-2027
+  cancel-in-progress: false
+
+jobs:
+  report:
+    if: github.repository == 'sangamsingh18/sangamsingh18' && github.ref_name == github.event.repository.default_branch && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Maintain profile or preview, verify and email report
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          PROFILE_AUTHOR_EMAIL: ${{ secrets.PROFILE_AUTHOR_EMAIL }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python3 -I -u scripts/daily_contribution.py
+
+  retire:
+    needs: report
+    if: always() && github.event_name == 'schedule' && github.repository == 'sangamsingh18/sangamsingh18'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Disable only this schedule after the last run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: Asia/Kolkata
+        run: |
+          if [[ "$(date +%Y%m%d%H)" -ge 2027123121 ]]; then
+            curl --fail --silent --show-error --retry 4 --retry-all-errors \
+              -X PUT -H "Authorization: Bearer $GH_TOKEN" \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/daily-contribution.yml/disable"
+          fi
